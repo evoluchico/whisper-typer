@@ -79,25 +79,6 @@ journalctl --user -u voice-typer.service -f
 - `stop` stops it for the current session.
 - `disable --now` stops it and prevents auto-start on login.
 
-## Publish to GitHub
-
-Initialize and push:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: whisper typer"
-git branch -M main
-git remote add origin https://github.com/<your-username>/whisper-typer.git
-git push -u origin main
-```
-
-Or with GitHub CLI:
-
-```bash
-gh repo create <your-username>/whisper-typer --public --source=. --remote=origin --push
-```
-
 ## How it behaves
 
 - Short presses with no usable speech are ignored.
