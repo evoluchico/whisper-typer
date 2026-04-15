@@ -1,0 +1,16 @@
+[Unit]
+Description=Whisper voice typer
+After=graphical-session.target
+Wants=graphical-session.target
+
+[Service]
+Type=simple
+Environment=DISPLAY=__DISPLAY__
+Environment=XAUTHORITY=__XAUTHORITY__
+Environment=PYNPUT_BACKEND=xorg
+ExecStart=__VENV_PYTHON__ __APP_PY__ --config __CONFIG_PATH__
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

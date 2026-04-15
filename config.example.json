@@ -1,0 +1,13 @@
+{
+  "hotkey": "<f4>",
+  "sample_rate": 16000,
+  "channels": 1,
+  "model_size": "base.en",
+  "device": "auto",
+  "beam_size": 1,
+  "language": "en",
+  "initial_prompt": "",
+  "silence_guard_seconds": 0.35,
+  "typing_backend": "xdotool",
+  "xdotool_delay_ms": 1
+}
