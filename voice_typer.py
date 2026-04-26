@@ -18,9 +18,8 @@ from pynput import keyboard
 import torch
 import whisper
 
-
 DEFAULT_CONFIG = {
-    "hotkey": "<f4>",
+    "hotkey": "<f9>",
     "sample_rate": 16000,
     "channels": 1,
     "model_size": "base.en",

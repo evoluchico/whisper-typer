@@ -5,8 +5,8 @@ Ubuntu voice typing app that runs in the background, listens for a global shortc
 ## What it does
 
 - Runs as a user service you can leave on all day.
-- Press `F4` once to start recording.
-- Press `F4` again to stop recording.
+- Press `F9` once to start recording.
+- Press `F9` again to stop recording.
 - The transcript is typed into whatever X11 window is focused, using synthetic keyboard input.
 
 ## Current assumptions
@@ -46,7 +46,7 @@ Default config:
 
 ```json
 {
-  "hotkey": "<f4>",
+  "hotkey": "<f9>",
   "sample_rate": 16000,
   "channels": 1,
   "model_size": "base.en",
